@@ -1,8 +1,19 @@
 {
     "brand": "IAASSE",
-    "generated_at": "2026-11-29 04:54:50",
+    "generated_at": "2026-11-29 11:20:12",
     "total_jobs": 25,
     "jobs": [
+        {
+            "title": "Toptal: CAD scripting Expert",
+            "company": "WeWorkRemotely",
+            "company_logo": null,
+            "country": "Worldwide",
+            "employment": "full-time",
+            "skills": [],
+            "salary": null,
+            "link": "https://weworkremotely.com/remote-jobs/toptal-cad-scripting-expert",
+            "date": 1794232662
+        },
         {
             "title": "Terac: Offensive Cybersecurity Engineers: Build RL Environments for AI Evaluation",
             "company": "WeWorkRemotely",
@@ -286,17 +297,6 @@
             "salary": null,
             "link": "https://weworkremotely.com/remote-jobs/a-team-senior-independent-software-developer-90-170-hr",
             "date": 1718559051
-        },
-        {
-            "title": "Storetasker: Senior Shopify Developer (Remote + Flexible)",
-            "company": "WeWorkRemotely",
-            "company_logo": null,
-            "country": "Worldwide",
-            "employment": "full-time",
-            "skills": [],
-            "salary": null,
-            "link": "https://weworkremotely.com/remote-jobs/storetasker-senior-shopify-developer-remote-flexible-3",
-            "date": 1715570070
         }
     ]
 }
