@@ -1,8 +1,19 @@
 {
     "brand": "IAASSE",
-    "generated_at": "2026-11-29 11:20:12",
+    "generated_at": "2026-11-29 20:38:47",
     "total_jobs": 25,
     "jobs": [
+        {
+            "title": "Lemon.io: Senior Magento Developer",
+            "company": "WeWorkRemotely",
+            "company_logo": null,
+            "country": "Worldwide",
+            "employment": "full-time",
+            "skills": [],
+            "salary": null,
+            "link": "https://weworkremotely.com/remote-jobs/lemon-io-senior-magento-developer",
+            "date": 1794415308
+        },
         {
             "title": "Toptal: CAD scripting Expert",
             "company": "WeWorkRemotely",
@@ -247,17 +258,6 @@
             "salary": null,
             "link": "https://weworkremotely.com/remote-jobs/gitlab-backend-engineer-knowledge-graph",
             "date": 1793431862
-        },
-        {
-            "title": "Jumio: Principal Enterprise Architect",
-            "company": "WeWorkRemotely",
-            "company_logo": null,
-            "country": "Worldwide",
-            "employment": "full-time",
-            "skills": [],
-            "salary": null,
-            "link": "https://weworkremotely.com/remote-jobs/jumio-principal-enterprise-architect",
-            "date": 1793345481
         },
         {
             "title": "Yooli: FULL TIME: Software Engineer Position - React and Rest",
