@@ -1,8 +1,32 @@
 {
     "brand": "IAASSE",
-    "generated_at": "2026-11-30 11:57:31",
+    "generated_at": "2026-12-01 06:41:12",
     "total_jobs": 25,
     "jobs": [
+        {
+            "title": "ProArch: Data Platform Architect",
+            "company": "WeWorkRemotely",
+            "company_logo": null,
+            "country": "Worldwide",
+            "employment": "full-time",
+            "skills": [
+                "data"
+            ],
+            "salary": null,
+            "link": "https://weworkremotely.com/remote-jobs/proarch-data-platform-architect",
+            "date": 1794416461
+        },
+        {
+            "title": "ProArch: Business System Analyst",
+            "company": "WeWorkRemotely",
+            "company_logo": null,
+            "country": "Worldwide",
+            "employment": "full-time",
+            "skills": [],
+            "salary": null,
+            "link": "https://weworkremotely.com/remote-jobs/proarch-business-system-analyst",
+            "date": 1794416459
+        },
         {
             "title": "Lemon.io: Senior Magento Developer",
             "company": "WeWorkRemotely",
@@ -236,28 +260,6 @@
             "salary": null,
             "link": "https://weworkremotely.com/remote-jobs/oportun-senior-ml-engineer-r14284",
             "date": 1793518235
-        },
-        {
-            "title": "Dropbox: Backend Product Software Engineer",
-            "company": "WeWorkRemotely",
-            "company_logo": null,
-            "country": "Worldwide",
-            "employment": "full-time",
-            "skills": [],
-            "salary": null,
-            "link": "https://weworkremotely.com/remote-jobs/dropbox-backend-product-software-engineer-1",
-            "date": 1793431872
-        },
-        {
-            "title": "GitLab: Backend Engineer, Knowledge Graph",
-            "company": "WeWorkRemotely",
-            "company_logo": null,
-            "country": "Worldwide",
-            "employment": "full-time",
-            "skills": [],
-            "salary": null,
-            "link": "https://weworkremotely.com/remote-jobs/gitlab-backend-engineer-knowledge-graph",
-            "date": 1793431862
         },
         {
             "title": "Yooli: FULL TIME: Software Engineer Position - React and Rest",
