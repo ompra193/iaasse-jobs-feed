@@ -1,8 +1,45 @@
 {
     "brand": "IAASSE",
-    "generated_at": "2026-12-01 06:41:12",
+    "generated_at": "2026-12-02 06:50:19",
     "total_jobs": 25,
     "jobs": [
+        {
+            "title": "Sezzle: Senior Data Engineer, Credit Reporting",
+            "company": "WeWorkRemotely",
+            "company_logo": null,
+            "country": "Worldwide",
+            "employment": "full-time",
+            "skills": [
+                "data"
+            ],
+            "salary": null,
+            "link": "https://weworkremotely.com/remote-jobs/sezzle-senior-data-engineer-credit-reporting",
+            "date": 1794416471
+        },
+        {
+            "title": "University of the People: Adjunct Instructor - Multiple Disciplines",
+            "company": "WeWorkRemotely",
+            "company_logo": null,
+            "country": "Worldwide",
+            "employment": "full-time",
+            "skills": [],
+            "salary": null,
+            "link": "https://weworkremotely.com/remote-jobs/university-of-the-people-adjunct-instructor-multiple-disciplines",
+            "date": 1794416470
+        },
+        {
+            "title": "Changing Lives Productions LLC: Assistant Editor",
+            "company": "WeWorkRemotely",
+            "company_logo": null,
+            "country": "Worldwide",
+            "employment": "full-time",
+            "skills": [
+                "assistant"
+            ],
+            "salary": null,
+            "link": "https://weworkremotely.com/remote-jobs/changing-lives-productions-llc-assistant-editor",
+            "date": 1794416466
+        },
         {
             "title": "ProArch: Data Platform Architect",
             "company": "WeWorkRemotely",
@@ -227,39 +264,6 @@
             "salary": null,
             "link": "https://weworkremotely.com/remote-jobs/welcomehome-software-senior-software-engineer",
             "date": 1793634714
-        },
-        {
-            "title": "Knock: Lending Manager (Front End) - Remote",
-            "company": "WeWorkRemotely",
-            "company_logo": null,
-            "country": "Worldwide",
-            "employment": "full-time",
-            "skills": [],
-            "salary": null,
-            "link": "https://weworkremotely.com/remote-jobs/knock-lending-manager-front-end-remote",
-            "date": 1793518264
-        },
-        {
-            "title": "ZoomInfo Technologies LLC: Principal Product Management, Growth",
-            "company": "WeWorkRemotely",
-            "company_logo": null,
-            "country": "Worldwide",
-            "employment": "full-time",
-            "skills": [],
-            "salary": null,
-            "link": "https://weworkremotely.com/remote-jobs/zoominfo-technologies-llc-principal-product-management-growth",
-            "date": 1793518253
-        },
-        {
-            "title": "Oportun: Senior ML Engineer (R14284)",
-            "company": "WeWorkRemotely",
-            "company_logo": null,
-            "country": "Worldwide",
-            "employment": "full-time",
-            "skills": [],
-            "salary": null,
-            "link": "https://weworkremotely.com/remote-jobs/oportun-senior-ml-engineer-r14284",
-            "date": 1793518235
         },
         {
             "title": "Yooli: FULL TIME: Software Engineer Position - React and Rest",
