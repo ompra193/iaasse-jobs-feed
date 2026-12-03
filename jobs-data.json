@@ -1,8 +1,46 @@
 {
     "brand": "IAASSE",
-    "generated_at": "2026-12-02 06:50:19",
+    "generated_at": "2026-12-03 11:51:22",
     "total_jobs": 25,
     "jobs": [
+        {
+            "title": "V4C.ai: Databricks QA Engineer",
+            "company": "WeWorkRemotely",
+            "company_logo": null,
+            "country": "Worldwide",
+            "employment": "full-time",
+            "skills": [
+                "ai",
+                "data"
+            ],
+            "salary": null,
+            "link": "https://weworkremotely.com/remote-jobs/v4c-ai-databricks-qa-engineer",
+            "date": 1794585493
+        },
+        {
+            "title": "Boulevard: Staff Software Engineer, Ecosystem",
+            "company": "WeWorkRemotely",
+            "company_logo": null,
+            "country": "Worldwide",
+            "employment": "full-time",
+            "skills": [],
+            "salary": null,
+            "link": "https://weworkremotely.com/remote-jobs/boulevard-staff-software-engineer-ecosystem",
+            "date": 1794585491
+        },
+        {
+            "title": "Sezzle: Data Engineer II, Credit Reporting",
+            "company": "WeWorkRemotely",
+            "company_logo": null,
+            "country": "Worldwide",
+            "employment": "full-time",
+            "skills": [
+                "data"
+            ],
+            "salary": null,
+            "link": "https://weworkremotely.com/remote-jobs/sezzle-data-engineer-ii-credit-reporting",
+            "date": 1794416473
+        },
         {
             "title": "Sezzle: Senior Data Engineer, Credit Reporting",
             "company": "WeWorkRemotely",
@@ -85,19 +123,6 @@
             "salary": null,
             "link": "https://weworkremotely.com/remote-jobs/toptal-cad-scripting-expert",
             "date": 1794232662
-        },
-        {
-            "title": "Terac: Offensive Cybersecurity Engineers: Build RL Environments for AI Evaluation",
-            "company": "WeWorkRemotely",
-            "company_logo": null,
-            "country": "Worldwide",
-            "employment": "full-time",
-            "skills": [
-                "ai"
-            ],
-            "salary": null,
-            "link": "https://weworkremotely.com/remote-jobs/terac-offensive-cybersecurity-engineers-build-rl-environments-for-ai-evaluation",
-            "date": 1794215212
         },
         {
             "title": "Exa: Support Engineer, PAYGO",
@@ -253,30 +278,6 @@
             "salary": null,
             "link": "https://weworkremotely.com/remote-jobs/custom-mechanical-solutions-quality-and-reliability-engineer",
             "date": 1793725216
-        },
-        {
-            "title": "WelcomeHome Software: Senior Software Engineer",
-            "company": "WeWorkRemotely",
-            "company_logo": null,
-            "country": "Worldwide",
-            "employment": "full-time",
-            "skills": [],
-            "salary": null,
-            "link": "https://weworkremotely.com/remote-jobs/welcomehome-software-senior-software-engineer",
-            "date": 1793634714
-        },
-        {
-            "title": "Yooli: FULL TIME: Software Engineer Position - React and Rest",
-            "company": "WeWorkRemotely",
-            "company_logo": null,
-            "country": "Worldwide",
-            "employment": "full-time",
-            "skills": [
-                "react"
-            ],
-            "salary": null,
-            "link": "https://weworkremotely.com/remote-jobs/yooli-full-time-software-engineer-position-react-and-rest-1",
-            "date": 1785909166
         },
         {
             "title": "A.Team: Senior Independent AI Engineer / Architect",
