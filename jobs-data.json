@@ -1,8 +1,19 @@
 {
     "brand": "IAASSE",
-    "generated_at": "2026-12-04 13:03:33",
+    "generated_at": "2026-12-05 01:52:21",
     "total_jobs": 25,
     "jobs": [
+        {
+            "title": "WeVote: Managing Editor (Volunteer)",
+            "company": "WeWorkRemotely",
+            "company_logo": null,
+            "country": "Worldwide",
+            "employment": "full-time",
+            "skills": [],
+            "salary": null,
+            "link": "https://weworkremotely.com/remote-jobs/wevote-managing-editor-volunteer",
+            "date": 1794606070
+        },
         {
             "title": "WeVote: Newsletter Team Co-Lead",
             "company": "WeWorkRemotely",
@@ -287,17 +298,6 @@
             "salary": null,
             "link": "https://weworkremotely.com/remote-jobs/toptal-ml-inference-engineer-terminal-bench-task-designer",
             "date": 1793828516
-        },
-        {
-            "title": "Crazy Maple Studio: Screenwriter - ReelShort (Contractor)",
-            "company": "WeWorkRemotely",
-            "company_logo": null,
-            "country": "Worldwide",
-            "employment": "contract",
-            "skills": [],
-            "salary": null,
-            "link": "https://weworkremotely.com/remote-jobs/crazy-maple-studio-screenwriter-reelshort-contractor",
-            "date": 1793811632
         }
     ]
 }
