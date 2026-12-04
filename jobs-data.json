@@ -1,8 +1,54 @@
 {
     "brand": "IAASSE",
-    "generated_at": "2026-12-03 11:51:22",
+    "generated_at": "2026-12-04 13:03:33",
     "total_jobs": 25,
     "jobs": [
+        {
+            "title": "WeVote: Newsletter Team Co-Lead",
+            "company": "WeWorkRemotely",
+            "company_logo": null,
+            "country": "Worldwide",
+            "employment": "full-time",
+            "skills": [],
+            "salary": null,
+            "link": "https://weworkremotely.com/remote-jobs/wevote-newsletter-team-co-lead",
+            "date": 1794606070
+        },
+        {
+            "title": "WeVote: Financial Controller 1",
+            "company": "WeWorkRemotely",
+            "company_logo": null,
+            "country": "Worldwide",
+            "employment": "full-time",
+            "skills": [],
+            "salary": null,
+            "link": "https://weworkremotely.com/remote-jobs/wevote-financial-controller-1",
+            "date": 1794606070
+        },
+        {
+            "title": "RHONDOS Inc: Director, Solutions Engineering",
+            "company": "WeWorkRemotely",
+            "company_logo": null,
+            "country": "Worldwide",
+            "employment": "full-time",
+            "skills": [],
+            "salary": null,
+            "link": "https://weworkremotely.com/remote-jobs/rhondos-inc-director-solutions-engineering",
+            "date": 1794585499
+        },
+        {
+            "title": "Crazy Maple Studio: AI-Assisted Story Writer (1099 Contract)",
+            "company": "WeWorkRemotely",
+            "company_logo": null,
+            "country": "Worldwide",
+            "employment": "contract",
+            "skills": [
+                "ai"
+            ],
+            "salary": null,
+            "link": "https://weworkremotely.com/remote-jobs/crazy-maple-studio-ai-assisted-story-writer-1099-contract",
+            "date": 1794585498
+        },
         {
             "title": "V4C.ai: Databricks QA Engineer",
             "company": "WeWorkRemotely",
@@ -232,19 +278,6 @@
             "date": 1793884953
         },
         {
-            "title": "Secure Privacy: Senior Full-Stack Web Developer (.NET/C#/MongoDB/Angular/Redux) \u2013 AI-First, with GDPR Experience",
-            "company": "WeWorkRemotely",
-            "company_logo": null,
-            "country": "Worldwide",
-            "employment": "full-time",
-            "skills": [
-                "ai"
-            ],
-            "salary": null,
-            "link": "https://weworkremotely.com/remote-jobs/secure-privacy-senior-full-stack-web-developer-net-c-mongodb-angular-redux-ai-first-with-gdpr-experience",
-            "date": 1793882367
-        },
-        {
             "title": "Toptal: ML Inference Engineer \u2013 Terminal-Bench Task Designer",
             "company": "WeWorkRemotely",
             "company_logo": null,
@@ -265,45 +298,6 @@
             "salary": null,
             "link": "https://weworkremotely.com/remote-jobs/crazy-maple-studio-screenwriter-reelshort-contractor",
             "date": 1793811632
-        },
-        {
-            "title": "Custom Mechanical Solutions: Quality and Reliability Engineer",
-            "company": "WeWorkRemotely",
-            "company_logo": null,
-            "country": "Worldwide",
-            "employment": "full-time",
-            "skills": [
-                "mechanical"
-            ],
-            "salary": null,
-            "link": "https://weworkremotely.com/remote-jobs/custom-mechanical-solutions-quality-and-reliability-engineer",
-            "date": 1793725216
-        },
-        {
-            "title": "A.Team: Senior Independent AI Engineer / Architect",
-            "company": "WeWorkRemotely",
-            "company_logo": null,
-            "country": "Worldwide",
-            "employment": "full-time",
-            "skills": [
-                "ai"
-            ],
-            "salary": null,
-            "link": "https://weworkremotely.com/remote-jobs/a-team-senior-independent-ai-engineer-architect",
-            "date": 1718561332
-        },
-        {
-            "title": "A.Team: Senior Independent Software Developer ($90-$170/hr)",
-            "company": "WeWorkRemotely",
-            "company_logo": null,
-            "country": "Worldwide",
-            "employment": "full-time",
-            "skills": [
-                "hr"
-            ],
-            "salary": null,
-            "link": "https://weworkremotely.com/remote-jobs/a-team-senior-independent-software-developer-90-170-hr",
-            "date": 1718559051
         }
     ]
 }
