@@ -1,8 +1,32 @@
 {
     "brand": "IAASSE",
-    "generated_at": "2026-12-06 01:25:18",
+    "generated_at": "2026-12-06 11:29:07",
     "total_jobs": 25,
     "jobs": [
+        {
+            "title": "Careerflow.ai: Code Reviewer - Golang",
+            "company": "WeWorkRemotely",
+            "company_logo": null,
+            "country": "Worldwide",
+            "employment": "full-time",
+            "skills": [
+                "ai"
+            ],
+            "salary": null,
+            "link": "https://weworkremotely.com/remote-jobs/careerflow-ai-code-reviewer-golang?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+            "date": 1794938502
+        },
+        {
+            "title": "WeVote: Director of Content Strategy",
+            "company": "WeWorkRemotely",
+            "company_logo": null,
+            "country": "Worldwide",
+            "employment": "full-time",
+            "skills": [],
+            "salary": null,
+            "link": "https://weworkremotely.com/remote-jobs/wevote-director-of-content-strategy?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+            "date": 1794853932
+        },
         {
             "title": "Sanctuary Computer: Head of Technology",
             "company": "WeWorkRemotely",
@@ -276,28 +300,6 @@
             "salary": null,
             "link": "https://weworkremotely.com/remote-jobs/karat-software-engineer-interviewer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
             "date": 1793989672
-        },
-        {
-            "title": "Golden 1 Credit Union: Web Applications Programmer II (Sitecore Development Required)",
-            "company": "WeWorkRemotely",
-            "company_logo": null,
-            "country": "Worldwide",
-            "employment": "govt",
-            "skills": [],
-            "salary": null,
-            "link": "https://weworkremotely.com/remote-jobs/golden-1-credit-union-web-applications-programmer-ii-sitecore-development-required?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-            "date": 1793913878
-        },
-        {
-            "title": "EPAM Systems: Senior Web Application Security Engineer",
-            "company": "WeWorkRemotely",
-            "company_logo": null,
-            "country": "Worldwide",
-            "employment": "govt",
-            "skills": [],
-            "salary": null,
-            "link": "https://weworkremotely.com/remote-jobs/epam-systems-senior-web-application-security-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-            "date": 1793913878
         }
     ]
 }
