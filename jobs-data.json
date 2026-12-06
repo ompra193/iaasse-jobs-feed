@@ -1,8 +1,34 @@
 {
     "brand": "IAASSE",
-    "generated_at": "2026-12-06 21:01:12",
+    "generated_at": "2026-12-07 05:27:15",
     "total_jobs": 25,
     "jobs": [
+        {
+            "title": "Elvoro: AI Creative Engineer (Social Media)",
+            "company": "WeWorkRemotely",
+            "company_logo": null,
+            "country": "Worldwide",
+            "employment": "full-time",
+            "skills": [
+                "ai"
+            ],
+            "salary": null,
+            "link": "https://weworkremotely.com/remote-jobs/elvoro-ai-creative-engineer-social-media?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
+            "date": 1794960751
+        },
+        {
+            "title": "Careerflow.ai: Code Reviewer - C++/C# (LATAM)",
+            "company": "WeWorkRemotely",
+            "company_logo": null,
+            "country": "Worldwide",
+            "employment": "full-time",
+            "skills": [
+                "ai"
+            ],
+            "salary": null,
+            "link": "https://weworkremotely.com/remote-jobs/careerflow-ai-code-reviewer-c-c-latam?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+            "date": 1794938504
+        },
         {
             "title": "Careerflow.ai: Code Reviewer - Golang",
             "company": "WeWorkRemotely",
@@ -276,30 +302,6 @@
             "salary": null,
             "link": "https://weworkremotely.com/remote-jobs/oneimaging-cloud-systems-administrator?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
             "date": 1794070872
-        },
-        {
-            "title": "OpenTrain AI: Full-Stack Engineer",
-            "company": "WeWorkRemotely",
-            "company_logo": null,
-            "country": "Worldwide",
-            "employment": "full-time",
-            "skills": [
-                "ai"
-            ],
-            "salary": null,
-            "link": "https://weworkremotely.com/remote-jobs/opentrain-ai-full-stack-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-            "date": 1793995998
-        },
-        {
-            "title": "Karat: Software Engineer Interviewer",
-            "company": "WeWorkRemotely",
-            "company_logo": null,
-            "country": "Worldwide",
-            "employment": "full-time",
-            "skills": [],
-            "salary": null,
-            "link": "https://weworkremotely.com/remote-jobs/karat-software-engineer-interviewer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-            "date": 1793989672
         }
     ]
 }
