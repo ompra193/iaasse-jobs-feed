@@ -1,8 +1,19 @@
 {
     "brand": "IAASSE",
-    "generated_at": "2026-12-08 06:51:18",
+    "generated_at": "2026-12-08 23:13:19",
     "total_jobs": 25,
     "jobs": [
+        {
+            "title": "G-P: Software Engineer II",
+            "company": "WeWorkRemotely",
+            "company_logo": null,
+            "country": "Worldwide",
+            "employment": "full-time",
+            "skills": [],
+            "salary": null,
+            "link": "https://weworkremotely.com/remote-jobs/g-p-software-engineer-ii?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+            "date": 1795001469
+        },
         {
             "title": "Lightbox Animation: Render Wrangler",
             "company": "WeWorkRemotely",
@@ -289,17 +300,6 @@
             "salary": null,
             "link": "https://weworkremotely.com/remote-jobs/toptal-cad-scripting-expert?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
             "date": 1794232662
-        },
-        {
-            "title": "Exa: Support Engineer, PAYGO",
-            "company": "WeWorkRemotely",
-            "company_logo": null,
-            "country": "Worldwide",
-            "employment": "full-time",
-            "skills": [],
-            "salary": null,
-            "link": "https://weworkremotely.com/remote-jobs/exa-support-engineer-paygo?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-            "date": 1794157243
         }
     ]
 }
