@@ -1,8 +1,19 @@
 {
     "brand": "IAASSE",
-    "generated_at": "2026-12-07 12:47:15",
+    "generated_at": "2026-12-08 06:51:18",
     "total_jobs": 25,
     "jobs": [
+        {
+            "title": "Lightbox Animation: Render Wrangler",
+            "company": "WeWorkRemotely",
+            "company_logo": null,
+            "country": "Worldwide",
+            "employment": "full-time",
+            "skills": [],
+            "salary": null,
+            "link": "https://weworkremotely.com/remote-jobs/lightbox-animation-render-wrangler?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+            "date": 1795001453
+        },
         {
             "title": "Elvoro: AI Creative Engineer (Social Media)",
             "company": "WeWorkRemotely",
@@ -289,19 +300,6 @@
             "salary": null,
             "link": "https://weworkremotely.com/remote-jobs/exa-support-engineer-paygo?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
             "date": 1794157243
-        },
-        {
-            "title": "OneImaging: Cloud Systems Administrator",
-            "company": "WeWorkRemotely",
-            "company_logo": null,
-            "country": "Worldwide",
-            "employment": "full-time",
-            "skills": [
-                "cloud"
-            ],
-            "salary": null,
-            "link": "https://weworkremotely.com/remote-jobs/oneimaging-cloud-systems-administrator?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-            "date": 1794070872
         }
     ]
 }
