@@ -1,8 +1,32 @@
 {
     "brand": "IAASSE",
-    "generated_at": "2026-12-15 06:10:13",
+    "generated_at": "2026-12-16 07:26:50",
     "total_jobs": 25,
     "jobs": [
+        {
+            "title": "Backblaze External Website: Solutions Engineer",
+            "company": "WeWorkRemotely",
+            "company_logo": null,
+            "country": "Worldwide",
+            "employment": "full-time",
+            "skills": [],
+            "salary": null,
+            "link": "https://weworkremotely.com/remote-jobs/backblaze-external-website-solutions-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+            "date": 1795107811
+        },
+        {
+            "title": "Go1 Australia: Finance Systems Engineer",
+            "company": "WeWorkRemotely",
+            "company_logo": null,
+            "country": "Worldwide",
+            "employment": "full-time",
+            "skills": [
+                "finance"
+            ],
+            "salary": null,
+            "link": "https://weworkremotely.com/remote-jobs/go1-australia-finance-systems-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+            "date": 1795107808
+        },
         {
             "title": "Mozilla: Staff Software Engineer, OS Integration",
             "company": "WeWorkRemotely",
@@ -146,19 +170,6 @@
             "date": 1795001494
         },
         {
-            "title": "Volga Partners: AI/ML Engineer - Production AI & LLM Systems (India)",
-            "company": "WeWorkRemotely",
-            "company_logo": null,
-            "country": "Worldwide",
-            "employment": "full-time",
-            "skills": [
-                "ai"
-            ],
-            "salary": null,
-            "link": "https://weworkremotely.com/remote-jobs/volga-partners-ai-ml-engineer-production-ai-llm-systems-india?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-            "date": 1795001491
-        },
-        {
             "title": "Siemens: Senior Power Systems Consultant",
             "company": "WeWorkRemotely",
             "company_logo": null,
@@ -284,19 +295,6 @@
             "salary": null,
             "link": "https://weworkremotely.com/remote-jobs/sanctuary-computer-head-of-technology-1?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
             "date": 1794841769
-        },
-        {
-            "title": "Movement Labs: Senior Data Engineers",
-            "company": "WeWorkRemotely",
-            "company_logo": null,
-            "country": "Worldwide",
-            "employment": "full-time",
-            "skills": [
-                "data"
-            ],
-            "salary": null,
-            "link": "https://weworkremotely.com/remote-jobs/movement-labs-senior-data-engineers?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-            "date": 1794762043
         }
     ]
 }
