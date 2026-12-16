@@ -1,8 +1,19 @@
 {
     "brand": "IAASSE",
-    "generated_at": "2026-12-16 07:26:50",
+    "generated_at": "2026-12-16 22:14:25",
     "total_jobs": 25,
     "jobs": [
+        {
+            "title": "Lithic: Senior Software Engineer, Issuing",
+            "company": "WeWorkRemotely",
+            "company_logo": null,
+            "country": "Worldwide",
+            "employment": "full-time",
+            "skills": [],
+            "salary": null,
+            "link": "https://weworkremotely.com/remote-jobs/lithic-senior-software-engineer-issuing?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+            "date": 1795113055
+        },
         {
             "title": "Backblaze External Website: Solutions Engineer",
             "company": "WeWorkRemotely",
@@ -284,17 +295,6 @@
             "salary": null,
             "link": "https://weworkremotely.com/remote-jobs/wevote-director-of-content-strategy?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
             "date": 1794853932
-        },
-        {
-            "title": "Sanctuary Computer: Head of Technology",
-            "company": "WeWorkRemotely",
-            "company_logo": null,
-            "country": "Worldwide",
-            "employment": "full-time",
-            "skills": [],
-            "salary": null,
-            "link": "https://weworkremotely.com/remote-jobs/sanctuary-computer-head-of-technology-1?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-            "date": 1794841769
         }
     ]
 }
