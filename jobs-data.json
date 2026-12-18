@@ -1,8 +1,19 @@
 {
     "brand": "IAASSE",
-    "generated_at": "2026-12-18 03:18:48",
+    "generated_at": "2026-12-18 09:35:51",
     "total_jobs": 25,
     "jobs": [
+        {
+            "title": "Collibra: Senior Customer Support Engineer",
+            "company": "WeWorkRemotely",
+            "company_logo": null,
+            "country": "Worldwide",
+            "employment": "full-time",
+            "skills": [],
+            "salary": null,
+            "link": "https://weworkremotely.com/remote-jobs/collibra-senior-customer-support-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+            "date": 1795154444
+        },
         {
             "title": "Airbnb: Machine Learning Engineer, Assistance Engineering",
             "company": "WeWorkRemotely",
@@ -280,19 +291,6 @@
             "salary": null,
             "link": "https://weworkremotely.com/remote-jobs/lightbox-animation-render-wrangler?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
             "date": 1795001453
-        },
-        {
-            "title": "Elvoro: AI Creative Engineer (Social Media)",
-            "company": "WeWorkRemotely",
-            "company_logo": null,
-            "country": "Worldwide",
-            "employment": "full-time",
-            "skills": [
-                "ai"
-            ],
-            "salary": null,
-            "link": "https://weworkremotely.com/remote-jobs/elvoro-ai-creative-engineer-social-media?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
-            "date": 1794960751
         }
     ]
 }
