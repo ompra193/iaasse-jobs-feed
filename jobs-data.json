@@ -1,8 +1,127 @@
 {
     "brand": "IAASSE",
-    "generated_at": "2026-12-19 22:04:31",
+    "generated_at": "2026-12-20 02:24:38",
     "total_jobs": 25,
     "jobs": [
+        {
+            "title": "Cockroach Labs: Member of Technical Staff (Storage)",
+            "company": "WeWorkRemotely",
+            "company_logo": null,
+            "country": "Worldwide",
+            "employment": "full-time",
+            "skills": [],
+            "salary": null,
+            "link": "https://weworkremotely.com/remote-jobs/cockroach-labs-member-of-technical-staff-storage?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+            "date": 1795240945
+        },
+        {
+            "title": "Airbnb: Senior Data Scientist, People Analytics & Research",
+            "company": "WeWorkRemotely",
+            "company_logo": null,
+            "country": "Worldwide",
+            "employment": "full-time",
+            "skills": [
+                "ai",
+                "data"
+            ],
+            "salary": null,
+            "link": "https://weworkremotely.com/remote-jobs/airbnb-senior-data-scientist-people-analytics-research?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+            "date": 1795240934
+        },
+        {
+            "title": "Elation Health: Principal, Key Accounts",
+            "company": "WeWorkRemotely",
+            "company_logo": null,
+            "country": "Worldwide",
+            "employment": "full-time",
+            "skills": [
+                "accounts"
+            ],
+            "salary": null,
+            "link": "https://weworkremotely.com/remote-jobs/elation-health-principal-key-accounts?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+            "date": 1795240933
+        },
+        {
+            "title": "Tebra: Staff Software Engineer, AI Engineering",
+            "company": "WeWorkRemotely",
+            "company_logo": null,
+            "country": "Worldwide",
+            "employment": "full-time",
+            "skills": [
+                "ai"
+            ],
+            "salary": null,
+            "link": "https://weworkremotely.com/remote-jobs/tebra-staff-software-engineer-ai-engineering?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
+            "date": 1795240933
+        },
+        {
+            "title": "Bybit: Country Manager",
+            "company": "WeWorkRemotely",
+            "company_logo": null,
+            "country": "Worldwide",
+            "employment": "full-time",
+            "skills": [],
+            "salary": null,
+            "link": "https://weworkremotely.com/remote-jobs/bybit-country-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs",
+            "date": 1795199549
+        },
+        {
+            "title": "Affirm: Affirm Bank Strategic Finance Lead",
+            "company": "WeWorkRemotely",
+            "company_logo": null,
+            "country": "Worldwide",
+            "employment": "govt",
+            "skills": [
+                "finance"
+            ],
+            "salary": null,
+            "link": "https://weworkremotely.com/remote-jobs/affirm-affirm-bank-strategic-finance-lead?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+            "date": 1795199534
+        },
+        {
+            "title": "Ritual: Ecosystem Engineer",
+            "company": "WeWorkRemotely",
+            "company_logo": null,
+            "country": "Worldwide",
+            "employment": "full-time",
+            "skills": [],
+            "salary": null,
+            "link": "https://weworkremotely.com/remote-jobs/ritual-ecosystem-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+            "date": 1795199501
+        },
+        {
+            "title": "PlanetScale: Compliance Program Manager",
+            "company": "WeWorkRemotely",
+            "company_logo": null,
+            "country": "Worldwide",
+            "employment": "full-time",
+            "skills": [],
+            "salary": null,
+            "link": "https://weworkremotely.com/remote-jobs/planetscale-compliance-program-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+            "date": 1795199497
+        },
+        {
+            "title": "SiteCare: WordPress Developer",
+            "company": "WeWorkRemotely",
+            "company_logo": null,
+            "country": "Worldwide",
+            "employment": "full-time",
+            "skills": [],
+            "salary": null,
+            "link": "https://weworkremotely.com/remote-jobs/sitecare-wordpress-developer-1?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+            "date": 1795194142
+        },
+        {
+            "title": "Siemens: Global Deal Enablement Architect",
+            "company": "WeWorkRemotely",
+            "company_logo": null,
+            "country": "Worldwide",
+            "employment": "full-time",
+            "skills": [],
+            "salary": null,
+            "link": "https://weworkremotely.com/remote-jobs/siemens-global-deal-enablement-architect?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+            "date": 1795194101
+        },
         {
             "title": "Freestar: Engineering Manager (Player-Coach)",
             "company": "WeWorkRemotely",
@@ -175,124 +294,6 @@
             "salary": null,
             "link": "https://weworkremotely.com/remote-jobs/collibra-senior-customer-support-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
             "date": 1795154444
-        },
-        {
-            "title": "Airbnb: Machine Learning Engineer, Assistance Engineering",
-            "company": "WeWorkRemotely",
-            "company_logo": null,
-            "country": "Worldwide",
-            "employment": "full-time",
-            "skills": [
-                "ai"
-            ],
-            "salary": null,
-            "link": "https://weworkremotely.com/remote-jobs/airbnb-machine-learning-engineer-assistance-engineering?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-            "date": 1795113102
-        },
-        {
-            "title": "CircleCI: Staff Software Engineer, Delivery Engineering",
-            "company": "WeWorkRemotely",
-            "company_logo": null,
-            "country": "Worldwide",
-            "employment": "full-time",
-            "skills": [],
-            "salary": null,
-            "link": "https://weworkremotely.com/remote-jobs/circleci-staff-software-engineer-delivery-engineering?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-            "date": 1795113100
-        },
-        {
-            "title": "Fin: Director, Solutions Engineering",
-            "company": "WeWorkRemotely",
-            "company_logo": null,
-            "country": "Worldwide",
-            "employment": "full-time",
-            "skills": [],
-            "salary": null,
-            "link": "https://weworkremotely.com/remote-jobs/fin-director-solutions-engineering?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-            "date": 1795113083
-        },
-        {
-            "title": "Lithic: Senior Software Engineer, Issuing",
-            "company": "WeWorkRemotely",
-            "company_logo": null,
-            "country": "Worldwide",
-            "employment": "full-time",
-            "skills": [],
-            "salary": null,
-            "link": "https://weworkremotely.com/remote-jobs/lithic-senior-software-engineer-issuing?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-            "date": 1795113055
-        },
-        {
-            "title": "Backblaze External Website: Solutions Engineer",
-            "company": "WeWorkRemotely",
-            "company_logo": null,
-            "country": "Worldwide",
-            "employment": "full-time",
-            "skills": [],
-            "salary": null,
-            "link": "https://weworkremotely.com/remote-jobs/backblaze-external-website-solutions-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-            "date": 1795107811
-        },
-        {
-            "title": "Go1 Australia: Finance Systems Engineer",
-            "company": "WeWorkRemotely",
-            "company_logo": null,
-            "country": "Worldwide",
-            "employment": "full-time",
-            "skills": [
-                "finance"
-            ],
-            "salary": null,
-            "link": "https://weworkremotely.com/remote-jobs/go1-australia-finance-systems-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-            "date": 1795107808
-        },
-        {
-            "title": "Mozilla: Staff Software Engineer, OS Integration",
-            "company": "WeWorkRemotely",
-            "company_logo": null,
-            "country": "Worldwide",
-            "employment": "full-time",
-            "skills": [],
-            "salary": null,
-            "link": "https://weworkremotely.com/remote-jobs/mozilla-staff-software-engineer-os-integration?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-            "date": 1795107806
-        },
-        {
-            "title": "Armada: AI Factory Customer Engineer",
-            "company": "WeWorkRemotely",
-            "company_logo": null,
-            "country": "Worldwide",
-            "employment": "full-time",
-            "skills": [
-                "ai"
-            ],
-            "salary": null,
-            "link": "https://weworkremotely.com/remote-jobs/armada-ai-factory-customer-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-            "date": 1795107801
-        },
-        {
-            "title": "Armada: Field CTO, AI Factory",
-            "company": "WeWorkRemotely",
-            "company_logo": null,
-            "country": "Worldwide",
-            "employment": "full-time",
-            "skills": [
-                "ai"
-            ],
-            "salary": null,
-            "link": "https://weworkremotely.com/remote-jobs/armada-field-cto-ai-factory?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-            "date": 1795107799
-        },
-        {
-            "title": "ChargePoint: PLM Analyst",
-            "company": "WeWorkRemotely",
-            "company_logo": null,
-            "country": "Worldwide",
-            "employment": "full-time",
-            "skills": [],
-            "salary": null,
-            "link": "https://weworkremotely.com/remote-jobs/chargepoint-plm-analyst?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-            "date": 1795107797
         }
     ]
 }
