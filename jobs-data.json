@@ -1,8 +1,19 @@
 {
     "brand": "IAASSE",
-    "generated_at": "2026-12-19 17:02:13",
+    "generated_at": "2026-12-19 22:04:31",
     "total_jobs": 25,
     "jobs": [
+        {
+            "title": "Freestar: Engineering Manager (Player-Coach)",
+            "company": "WeWorkRemotely",
+            "company_logo": null,
+            "country": "Worldwide",
+            "employment": "full-time",
+            "skills": [],
+            "salary": null,
+            "link": "https://weworkremotely.com/remote-jobs/freestar-engineering-manager-player-coach?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+            "date": 1795194095
+        },
         {
             "title": "Backblaze External Website: Manager, Solutions Engineer",
             "company": "WeWorkRemotely",
@@ -282,19 +293,6 @@
             "salary": null,
             "link": "https://weworkremotely.com/remote-jobs/chargepoint-plm-analyst?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
             "date": 1795107797
-        },
-        {
-            "title": "Lemon.io: Senior React Full-stack Developer",
-            "company": "WeWorkRemotely",
-            "company_logo": null,
-            "country": "Worldwide",
-            "employment": "full-time",
-            "skills": [
-                "react"
-            ],
-            "salary": null,
-            "link": "https://weworkremotely.com/remote-jobs/lemon-io-senior-react-full-stack-developer-8?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-            "date": 1795104735
         }
     ]
 }
