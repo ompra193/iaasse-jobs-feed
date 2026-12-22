@@ -1,8 +1,67 @@
 {
     "brand": "IAASSE",
-    "generated_at": "2026-12-22 05:35:08",
+    "generated_at": "2026-12-22 19:02:47",
     "total_jobs": 23,
     "jobs": [
+        {
+            "title": "Airbnb: Senior Mobile Software Engineer, Quality Engineering",
+            "company": "WeWorkRemotely",
+            "company_logo": null,
+            "country": "Worldwide",
+            "employment": "full-time",
+            "skills": [
+                "ai"
+            ],
+            "salary": null,
+            "link": "https://weworkremotely.com/remote-jobs/airbnb-senior-mobile-software-engineer-quality-engineering?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+            "date": 1795500123
+        },
+        {
+            "title": "Stripe: Backend Engineer, Developer & End-user Experience Platform",
+            "company": "WeWorkRemotely",
+            "company_logo": null,
+            "country": "Worldwide",
+            "employment": "full-time",
+            "skills": [],
+            "salary": null,
+            "link": "https://weworkremotely.com/remote-jobs/stripe-backend-engineer-developer-end-user-experience-platform?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
+            "date": 1795500092
+        },
+        {
+            "title": "Reddit: Frontend Engineer, Ads Campaign Manager",
+            "company": "WeWorkRemotely",
+            "company_logo": null,
+            "country": "Worldwide",
+            "employment": "full-time",
+            "skills": [
+                "ai"
+            ],
+            "salary": null,
+            "link": "https://weworkremotely.com/remote-jobs/reddit-frontend-engineer-ads-campaign-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs",
+            "date": 1795458748
+        },
+        {
+            "title": "Coinbase: Corporate Development Senior Manager",
+            "company": "WeWorkRemotely",
+            "company_logo": null,
+            "country": "Worldwide",
+            "employment": "full-time",
+            "skills": [],
+            "salary": null,
+            "link": "https://weworkremotely.com/remote-jobs/coinbase-corporate-development-senior-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+            "date": 1795458732
+        },
+        {
+            "title": "Maven Clinic: Manager, Payments & Reconciliation",
+            "company": "WeWorkRemotely",
+            "company_logo": null,
+            "country": "Worldwide",
+            "employment": "full-time",
+            "skills": [],
+            "salary": null,
+            "link": "https://weworkremotely.com/remote-jobs/maven-clinic-manager-payments-reconciliation?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+            "date": 1795458707
+        },
         {
             "title": "Elation Health: Staff Software Engineer",
             "company": "WeWorkRemotely",
@@ -206,63 +265,6 @@
             "salary": null,
             "link": "https://weworkremotely.com/remote-jobs/oddball-integration-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
             "date": 1795366836
-        },
-        {
-            "title": "Celonis: Applied AI Value Consultant",
-            "company": "WeWorkRemotely",
-            "company_logo": null,
-            "country": "Worldwide",
-            "employment": "full-time",
-            "skills": [
-                "ai"
-            ],
-            "salary": null,
-            "link": "https://weworkremotely.com/remote-jobs/celonis-applied-ai-value-consultant?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-            "date": 1795327374
-        },
-        {
-            "title": "Coinbase: Communications Generalist",
-            "company": "WeWorkRemotely",
-            "company_logo": null,
-            "country": "Worldwide",
-            "employment": "full-time",
-            "skills": [],
-            "salary": null,
-            "link": "https://weworkremotely.com/remote-jobs/coinbase-communications-generalist?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-            "date": 1795327374
-        },
-        {
-            "title": "OKX: Associate General Counsel",
-            "company": "WeWorkRemotely",
-            "company_logo": null,
-            "country": "Worldwide",
-            "employment": "full-time",
-            "skills": [],
-            "salary": null,
-            "link": "https://weworkremotely.com/remote-jobs/okx-associate-general-counsel?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs",
-            "date": 1795327353
-        },
-        {
-            "title": "OKX: Affiliate Manager",
-            "company": "WeWorkRemotely",
-            "company_logo": null,
-            "country": "Worldwide",
-            "employment": "full-time",
-            "skills": [],
-            "salary": null,
-            "link": "https://weworkremotely.com/remote-jobs/okx-affiliate-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs",
-            "date": 1795327349
-        },
-        {
-            "title": "CircleCI: Staff Software Engineer, On-Prem",
-            "company": "WeWorkRemotely",
-            "company_logo": null,
-            "country": "Worldwide",
-            "employment": "full-time",
-            "skills": [],
-            "salary": null,
-            "link": "https://weworkremotely.com/remote-jobs/circleci-staff-software-engineer-on-prem?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-            "date": 1795327298
         }
     ]
 }
