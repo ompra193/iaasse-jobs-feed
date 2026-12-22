@@ -1,8 +1,111 @@
 {
     "brand": "IAASSE",
-    "generated_at": "2026-12-22 19:02:47",
-    "total_jobs": 23,
+    "generated_at": "2026-12-23 04:16:10",
+    "total_jobs": 24,
     "jobs": [
+        {
+            "title": "Ritual: Software Engineer Intern",
+            "company": "WeWorkRemotely",
+            "company_logo": null,
+            "country": "Worldwide",
+            "employment": "internship",
+            "skills": [],
+            "salary": null,
+            "link": "https://weworkremotely.com/remote-jobs/ritual-software-engineer-intern?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+            "date": 1795545129
+        },
+        {
+            "title": "Twilio: DevOps Engineer (Observability)",
+            "company": "WeWorkRemotely",
+            "company_logo": null,
+            "country": "Worldwide",
+            "employment": "full-time",
+            "skills": [],
+            "salary": null,
+            "link": "https://weworkremotely.com/remote-jobs/twilio-devops-engineer-observability?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+            "date": 1795545122
+        },
+        {
+            "title": "Datadog: Senior Sales Engineer - AI Accounts",
+            "company": "WeWorkRemotely",
+            "company_logo": null,
+            "country": "Worldwide",
+            "employment": "full-time",
+            "skills": [
+                "ai",
+                "data",
+                "accounts"
+            ],
+            "salary": null,
+            "link": "https://weworkremotely.com/remote-jobs/datadog-senior-sales-engineer-ai-accounts?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+            "date": 1795545102
+        },
+        {
+            "title": "ZoomInfo Technologies LLC: Senior Employment Counsel",
+            "company": "WeWorkRemotely",
+            "company_logo": null,
+            "country": "Worldwide",
+            "employment": "full-time",
+            "skills": [],
+            "salary": null,
+            "link": "https://weworkremotely.com/remote-jobs/zoominfo-technologies-llc-senior-employment-counsel?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+            "date": 1795545078
+        },
+        {
+            "title": "Perdoceo Education Corporation: Adjunct Instructor- Cybersecurity- CTU Online",
+            "company": "WeWorkRemotely",
+            "company_logo": null,
+            "country": "Worldwide",
+            "employment": "full-time",
+            "skills": [],
+            "salary": null,
+            "link": "https://weworkremotely.com/remote-jobs/perdoceo-education-corporation-adjunct-instructor-cybersecurity-ctu-online?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+            "date": 1795539654
+        },
+        {
+            "title": "Perdoceo Education Corporation: Adjunct Instructor- Artificial Intelligence- CTU Online",
+            "company": "WeWorkRemotely",
+            "company_logo": null,
+            "country": "Worldwide",
+            "employment": "full-time",
+            "skills": [],
+            "salary": null,
+            "link": "https://weworkremotely.com/remote-jobs/perdoceo-education-corporation-adjunct-instructor-artificial-intelligence-ctu-online?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+            "date": 1795539652
+        },
+        {
+            "title": "Perdoceo Education Corporation: Adjunct Instructor - Healthcare Information Technology - CTU Online",
+            "company": "WeWorkRemotely",
+            "company_logo": null,
+            "country": "Worldwide",
+            "employment": "full-time",
+            "skills": [],
+            "salary": null,
+            "link": "https://weworkremotely.com/remote-jobs/perdoceo-education-corporation-adjunct-instructor-healthcare-information-technology-ctu-online?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+            "date": 1795539650
+        },
+        {
+            "title": "TransPerfect: Plumeria - Voice Message Collection Project - India",
+            "company": "WeWorkRemotely",
+            "company_logo": null,
+            "country": "Worldwide",
+            "employment": "full-time",
+            "skills": [],
+            "salary": null,
+            "link": "https://weworkremotely.com/remote-jobs/transperfect-plumeria-voice-message-collection-project-india?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+            "date": 1795539644
+        },
+        {
+            "title": "Rubrik Job Board: Global Professional Services Partner Leader, Professional Services",
+            "company": "WeWorkRemotely",
+            "company_logo": null,
+            "country": "Worldwide",
+            "employment": "full-time",
+            "skills": [],
+            "salary": null,
+            "link": "https://weworkremotely.com/remote-jobs/rubrik-job-board-global-professional-services-partner-leader-professional-services?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+            "date": 1795500148
+        },
         {
             "title": "Airbnb: Senior Mobile Software Engineer, Quality Engineering",
             "company": "WeWorkRemotely",
@@ -153,118 +256,29 @@
             "date": 1795413657
         },
         {
-            "title": "Doximity: Senior Software Engineer, Data Platform",
+            "title": "Proxify AB: Senior Fullstack Developer (React.js / Node.js)",
             "company": "WeWorkRemotely",
             "company_logo": null,
             "country": "Worldwide",
             "employment": "full-time",
             "skills": [
-                "data"
+                "react",
+                "node"
             ],
             "salary": null,
-            "link": "https://weworkremotely.com/remote-jobs/doximity-senior-software-engineer-data-platform?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-            "date": 1795372324
+            "link": "https://weworkremotely.com/remote-jobs/proxify-ab-senior-fullstack-developer-react-js-node-js-6?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+            "date": 1795084824
         },
         {
-            "title": "Smartsheet: Sr. Software Engineer I (Remote Eligible)",
+            "title": "Cambridge Information Group Inc: Front-End Developer",
             "company": "WeWorkRemotely",
             "company_logo": null,
             "country": "Worldwide",
             "employment": "full-time",
             "skills": [],
             "salary": null,
-            "link": "https://weworkremotely.com/remote-jobs/smartsheet-sr-software-engineer-i-remote-eligible?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs",
-            "date": 1795372324
-        },
-        {
-            "title": "Ritual: Smart Contract Engineer",
-            "company": "WeWorkRemotely",
-            "company_logo": null,
-            "country": "Worldwide",
-            "employment": "contract",
-            "skills": [],
-            "salary": null,
-            "link": "https://weworkremotely.com/remote-jobs/ritual-smart-contract-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-            "date": 1795372324
-        },
-        {
-            "title": "Reddit: Engineering Manager, Ads Product Catalogs",
-            "company": "WeWorkRemotely",
-            "company_logo": null,
-            "country": "Worldwide",
-            "employment": "full-time",
-            "skills": [],
-            "salary": null,
-            "link": "https://weworkremotely.com/remote-jobs/reddit-engineering-manager-ads-product-catalogs?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
-            "date": 1795372285
-        },
-        {
-            "title": "OKX: Compliance Analyst / Senior Compliance Analyst (Special Investigations)",
-            "company": "WeWorkRemotely",
-            "company_logo": null,
-            "country": "Worldwide",
-            "employment": "full-time",
-            "skills": [],
-            "salary": null,
-            "link": "https://weworkremotely.com/remote-jobs/okx-compliance-analyst-senior-compliance-analyst-special-investigations?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs",
-            "date": 1795372285
-        },
-        {
-            "title": "Coinbase: Compliance, International Investigations Associate",
-            "company": "WeWorkRemotely",
-            "company_logo": null,
-            "country": "Worldwide",
-            "employment": "internship",
-            "skills": [],
-            "salary": null,
-            "link": "https://weworkremotely.com/remote-jobs/coinbase-compliance-international-investigations-associate?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-            "date": 1795372271
-        },
-        {
-            "title": "General Dynamics Information Technology: ServiceNow Developer",
-            "company": "WeWorkRemotely",
-            "company_logo": null,
-            "country": "Worldwide",
-            "employment": "full-time",
-            "skills": [],
-            "salary": null,
-            "link": "https://weworkremotely.com/remote-jobs/general-dynamics-information-technology-servicenow-developer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-            "date": 1795366844
-        },
-        {
-            "title": "Oddball: Data Engineer",
-            "company": "WeWorkRemotely",
-            "company_logo": null,
-            "country": "Worldwide",
-            "employment": "full-time",
-            "skills": [
-                "data"
-            ],
-            "salary": null,
-            "link": "https://weworkremotely.com/remote-jobs/oddball-data-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-            "date": 1795366841
-        },
-        {
-            "title": "Oddball: Senior Integration Engineer",
-            "company": "WeWorkRemotely",
-            "company_logo": null,
-            "country": "Worldwide",
-            "employment": "full-time",
-            "skills": [],
-            "salary": null,
-            "link": "https://weworkremotely.com/remote-jobs/oddball-senior-integration-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-            "date": 1795366840
-        },
-        {
-            "title": "Oddball: Integration Engineer",
-            "company": "WeWorkRemotely",
-            "company_logo": null,
-            "country": "Worldwide",
-            "employment": "full-time",
-            "skills": [],
-            "salary": null,
-            "link": "https://weworkremotely.com/remote-jobs/oddball-integration-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-            "date": 1795366836
+            "link": "https://weworkremotely.com/remote-jobs/cambridge-information-group-inc-front-end-developer?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs",
+            "date": 1793223763
         }
     ]
 }
