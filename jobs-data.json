@@ -1,8 +1,89 @@
 {
     "brand": "IAASSE",
-    "generated_at": "2026-12-23 10:25:36",
-    "total_jobs": 24,
+    "generated_at": "2026-12-23 18:40:05",
+    "total_jobs": 25,
     "jobs": [
+        {
+            "title": "OKX: Head of Compliance & MLRO - Nigeria",
+            "company": "WeWorkRemotely",
+            "company_logo": null,
+            "country": "Worldwide",
+            "employment": "full-time",
+            "skills": [],
+            "salary": null,
+            "link": "https://weworkremotely.com/remote-jobs/okx-head-of-compliance-mlro-nigeria?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs",
+            "date": 1795586526
+        },
+        {
+            "title": "Mercury: Litigation Paralegal",
+            "company": "WeWorkRemotely",
+            "company_logo": null,
+            "country": "Worldwide",
+            "employment": "full-time",
+            "skills": [],
+            "salary": null,
+            "link": "https://weworkremotely.com/remote-jobs/mercury-litigation-paralegal?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+            "date": 1795586501
+        },
+        {
+            "title": "Ritual: Validator Engineer",
+            "company": "WeWorkRemotely",
+            "company_logo": null,
+            "country": "Worldwide",
+            "employment": "full-time",
+            "skills": [],
+            "salary": null,
+            "link": "https://weworkremotely.com/remote-jobs/ritual-validator-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+            "date": 1795586492
+        },
+        {
+            "title": "BeyondTrust: Software Development Engineer",
+            "company": "WeWorkRemotely",
+            "company_logo": null,
+            "country": "Worldwide",
+            "employment": "full-time",
+            "skills": [],
+            "salary": null,
+            "link": "https://weworkremotely.com/remote-jobs/beyondtrust-software-development-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+            "date": 1795586476
+        },
+        {
+            "title": "Pinterest: Principal Engineer, Big Data Platform",
+            "company": "WeWorkRemotely",
+            "company_logo": null,
+            "country": "Worldwide",
+            "employment": "full-time",
+            "skills": [
+                "data"
+            ],
+            "salary": null,
+            "link": "https://weworkremotely.com/remote-jobs/pinterest-principal-engineer-big-data-platform?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+            "date": 1795545157
+        },
+        {
+            "title": "Pinterest: Principal Engineer, AI Platform",
+            "company": "WeWorkRemotely",
+            "company_logo": null,
+            "country": "Worldwide",
+            "employment": "full-time",
+            "skills": [
+                "ai"
+            ],
+            "salary": null,
+            "link": "https://weworkremotely.com/remote-jobs/pinterest-principal-engineer-ai-platform?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+            "date": 1795545157
+        },
+        {
+            "title": "Ritual: TEE Specialist",
+            "company": "WeWorkRemotely",
+            "company_logo": null,
+            "country": "Worldwide",
+            "employment": "full-time",
+            "skills": [],
+            "salary": null,
+            "link": "https://weworkremotely.com/remote-jobs/ritual-tee-specialist?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+            "date": 1795545138
+        },
         {
             "title": "Ritual: Software Engineer Intern",
             "company": "WeWorkRemotely",
@@ -188,72 +269,6 @@
             "salary": null,
             "link": "https://weworkremotely.com/remote-jobs/oddball-senior-data-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
             "date": 1795453265
-        },
-        {
-            "title": "Affirm: Analytics Lead, Full Stack",
-            "company": "WeWorkRemotely",
-            "company_logo": null,
-            "country": "Worldwide",
-            "employment": "full-time",
-            "skills": [],
-            "salary": null,
-            "link": "https://weworkremotely.com/remote-jobs/affirm-analytics-lead-full-stack-1?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-            "date": 1795413750
-        },
-        {
-            "title": "Coinbase: Compliance Investigations Associate",
-            "company": "WeWorkRemotely",
-            "company_logo": null,
-            "country": "Worldwide",
-            "employment": "full-time",
-            "skills": [],
-            "salary": null,
-            "link": "https://weworkremotely.com/remote-jobs/coinbase-compliance-investigations-associate?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-            "date": 1795413740
-        },
-        {
-            "title": "Descript: Software Engineer, Product",
-            "company": "WeWorkRemotely",
-            "company_logo": null,
-            "country": "Worldwide",
-            "employment": "full-time",
-            "skills": [],
-            "salary": null,
-            "link": "https://weworkremotely.com/remote-jobs/descript-software-engineer-product?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-            "date": 1795413726
-        },
-        {
-            "title": "BeyondTrust: Site Reliability Engineer",
-            "company": "WeWorkRemotely",
-            "company_logo": null,
-            "country": "Worldwide",
-            "employment": "full-time",
-            "skills": [],
-            "salary": null,
-            "link": "https://weworkremotely.com/remote-jobs/beyondtrust-site-reliability-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-            "date": 1795413719
-        },
-        {
-            "title": "Alloy: Senior Solutions Architect - Transaction Monitoring",
-            "company": "WeWorkRemotely",
-            "company_logo": null,
-            "country": "Worldwide",
-            "employment": "full-time",
-            "skills": [],
-            "salary": null,
-            "link": "https://weworkremotely.com/remote-jobs/alloy-senior-solutions-architect-transaction-monitoring?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-            "date": 1795413688
-        },
-        {
-            "title": "Upstart: Frontend Software Engineer, Personal Loans",
-            "company": "WeWorkRemotely",
-            "company_logo": null,
-            "country": "Worldwide",
-            "employment": "full-time",
-            "skills": [],
-            "salary": null,
-            "link": "https://weworkremotely.com/remote-jobs/upstart-frontend-software-engineer-personal-loans?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs",
-            "date": 1795413657
         },
         {
             "title": "Proxify AB: Senior Fullstack Developer (React.js / Node.js)",
