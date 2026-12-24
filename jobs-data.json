@@ -1,8 +1,67 @@
 {
     "brand": "IAASSE",
-    "generated_at": "2026-12-24 10:30:21",
-    "total_jobs": 25,
+    "generated_at": "2026-12-24 18:48:07",
+    "total_jobs": 24,
     "jobs": [
+        {
+            "title": "American Society of Anesthesiologists\u00ae: Summer Intern - Quality (Health Policy / Economics) - Remote",
+            "company": "WeWorkRemotely",
+            "company_logo": null,
+            "country": "Worldwide",
+            "employment": "internship",
+            "skills": [],
+            "salary": null,
+            "link": "https://weworkremotely.com/remote-jobs/american-society-of-anesthesiologists-summer-intern-quality-health-policy-economics-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+            "date": 1795627210
+        },
+        {
+            "title": "Oddball: QA/Test Engineer",
+            "company": "WeWorkRemotely",
+            "company_logo": null,
+            "country": "Worldwide",
+            "employment": "full-time",
+            "skills": [],
+            "salary": null,
+            "link": "https://weworkremotely.com/remote-jobs/oddball-qa-test-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+            "date": 1795626010
+        },
+        {
+            "title": "Wrike: Staff Software Engineer",
+            "company": "WeWorkRemotely",
+            "company_logo": null,
+            "country": "Worldwide",
+            "employment": "full-time",
+            "skills": [],
+            "salary": null,
+            "link": "https://weworkremotely.com/remote-jobs/wrike-staff-software-engineer-1?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
+            "date": 1795586591
+        },
+        {
+            "title": "Datadog: Senior Sales Engineer - Majors (Central)",
+            "company": "WeWorkRemotely",
+            "company_logo": null,
+            "country": "Worldwide",
+            "employment": "full-time",
+            "skills": [
+                "data"
+            ],
+            "salary": null,
+            "link": "https://weworkremotely.com/remote-jobs/datadog-senior-sales-engineer-majors-central?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+            "date": 1795586553
+        },
+        {
+            "title": "Airbnb: Senior Staff Machine Learning Engineer, Trust",
+            "company": "WeWorkRemotely",
+            "company_logo": null,
+            "country": "Worldwide",
+            "employment": "full-time",
+            "skills": [
+                "ai"
+            ],
+            "salary": null,
+            "link": "https://weworkremotely.com/remote-jobs/airbnb-senior-staff-machine-learning-engineer-trust?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+            "date": 1795586553
+        },
         {
             "title": "Airbnb: Senior Staff Machine Learning Engineer, Post Training",
             "company": "WeWorkRemotely",
@@ -14,19 +73,6 @@
             ],
             "salary": null,
             "link": "https://weworkremotely.com/remote-jobs/airbnb-senior-staff-machine-learning-engineer-post-training?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-            "date": 1795586543
-        },
-        {
-            "title": "Datadog: Senior Sales Engineer - FED",
-            "company": "WeWorkRemotely",
-            "company_logo": null,
-            "country": "Worldwide",
-            "employment": "full-time",
-            "skills": [
-                "data"
-            ],
-            "salary": null,
-            "link": "https://weworkremotely.com/remote-jobs/datadog-senior-sales-engineer-fed?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
             "date": 1795586543
         },
         {
@@ -234,66 +280,6 @@
             "salary": null,
             "link": "https://weworkremotely.com/remote-jobs/transperfect-plumeria-voice-message-collection-project-india?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
             "date": 1795539644
-        },
-        {
-            "title": "Rubrik Job Board: Global Professional Services Partner Leader, Professional Services",
-            "company": "WeWorkRemotely",
-            "company_logo": null,
-            "country": "Worldwide",
-            "employment": "full-time",
-            "skills": [],
-            "salary": null,
-            "link": "https://weworkremotely.com/remote-jobs/rubrik-job-board-global-professional-services-partner-leader-professional-services?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-            "date": 1795500148
-        },
-        {
-            "title": "Airbnb: Senior Mobile Software Engineer, Quality Engineering",
-            "company": "WeWorkRemotely",
-            "company_logo": null,
-            "country": "Worldwide",
-            "employment": "full-time",
-            "skills": [
-                "ai"
-            ],
-            "salary": null,
-            "link": "https://weworkremotely.com/remote-jobs/airbnb-senior-mobile-software-engineer-quality-engineering?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-            "date": 1795500123
-        },
-        {
-            "title": "Stripe: Backend Engineer, Developer & End-user Experience Platform",
-            "company": "WeWorkRemotely",
-            "company_logo": null,
-            "country": "Worldwide",
-            "employment": "full-time",
-            "skills": [],
-            "salary": null,
-            "link": "https://weworkremotely.com/remote-jobs/stripe-backend-engineer-developer-end-user-experience-platform?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
-            "date": 1795500092
-        },
-        {
-            "title": "Proxify AB: Senior Fullstack Developer (React.js / Node.js)",
-            "company": "WeWorkRemotely",
-            "company_logo": null,
-            "country": "Worldwide",
-            "employment": "full-time",
-            "skills": [
-                "react",
-                "node"
-            ],
-            "salary": null,
-            "link": "https://weworkremotely.com/remote-jobs/proxify-ab-senior-fullstack-developer-react-js-node-js-6?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-            "date": 1795084824
-        },
-        {
-            "title": "Cambridge Information Group Inc: Front-End Developer",
-            "company": "WeWorkRemotely",
-            "company_logo": null,
-            "country": "Worldwide",
-            "employment": "full-time",
-            "skills": [],
-            "salary": null,
-            "link": "https://weworkremotely.com/remote-jobs/cambridge-information-group-inc-front-end-developer?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs",
-            "date": 1793223763
         }
     ]
 }
