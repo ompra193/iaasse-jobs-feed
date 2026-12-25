@@ -1,8 +1,98 @@
 {
     "brand": "IAASSE",
-    "generated_at": "2026-12-25 18:37:19",
+    "generated_at": "2026-12-26 04:00:15",
     "total_jobs": 24,
     "jobs": [
+        {
+            "title": "Maven Clinic: Senior Client Success Manager",
+            "company": "WeWorkRemotely",
+            "company_logo": null,
+            "country": "Worldwide",
+            "employment": "full-time",
+            "skills": [],
+            "salary": null,
+            "link": "https://weworkremotely.com/remote-jobs/maven-clinic-senior-client-success-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+            "date": 1795804319
+        },
+        {
+            "title": "Oscilar: VP of Engineering",
+            "company": "WeWorkRemotely",
+            "company_logo": null,
+            "country": "Worldwide",
+            "employment": "full-time",
+            "skills": [],
+            "salary": null,
+            "link": "https://weworkremotely.com/remote-jobs/oscilar-vp-of-engineering?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+            "date": 1795794248
+        },
+        {
+            "title": "Tilt: Senior iOS Engineer",
+            "company": "WeWorkRemotely",
+            "company_logo": null,
+            "country": "Worldwide",
+            "employment": "full-time",
+            "skills": [],
+            "salary": null,
+            "link": "https://weworkremotely.com/remote-jobs/tilt-senior-ios-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+            "date": 1795789238
+        },
+        {
+            "title": "DuckDuckGo: Senior Product Partnerships Manager (Remote within USA or Canada)",
+            "company": "WeWorkRemotely",
+            "company_logo": null,
+            "country": "Worldwide",
+            "employment": "full-time",
+            "skills": [],
+            "salary": null,
+            "link": "https://weworkremotely.com/remote-jobs/duckduckgo-senior-product-partnerships-manager-remote-within-usa-or-canada?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+            "date": 1795785642
+        },
+        {
+            "title": "Oscilar: Engineering Manager - AI Agents (Agent Platform, LLMs, Evals)",
+            "company": "WeWorkRemotely",
+            "company_logo": null,
+            "country": "Worldwide",
+            "employment": "full-time",
+            "skills": [
+                "ai"
+            ],
+            "salary": null,
+            "link": "https://weworkremotely.com/remote-jobs/oscilar-engineering-manager-ai-agents-agent-platform-llms-evals?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+            "date": 1795783239
+        },
+        {
+            "title": "Vultr: Principal Engineer, Network Security",
+            "company": "WeWorkRemotely",
+            "company_logo": null,
+            "country": "Worldwide",
+            "employment": "full-time",
+            "skills": [],
+            "salary": null,
+            "link": "https://weworkremotely.com/remote-jobs/vultr-principal-engineer-network-security?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+            "date": 1795780839
+        },
+        {
+            "title": "Vultr: Principal Engineer, Network Software (Traffic & Modeling)",
+            "company": "WeWorkRemotely",
+            "company_logo": null,
+            "country": "Worldwide",
+            "employment": "full-time",
+            "skills": [],
+            "salary": null,
+            "link": "https://weworkremotely.com/remote-jobs/vultr-principal-engineer-network-software-traffic-modeling?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+            "date": 1795779639
+        },
+        {
+            "title": "Sardine: QA Automation Engineer",
+            "company": "WeWorkRemotely",
+            "company_logo": null,
+            "country": "Worldwide",
+            "employment": "full-time",
+            "skills": [],
+            "salary": null,
+            "link": "https://weworkremotely.com/remote-jobs/sardine-qa-automation-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+            "date": 1795778451
+        },
         {
             "title": "Paxos: Senior Application Security Engineer",
             "company": "WeWorkRemotely",
@@ -188,100 +278,6 @@
             "salary": null,
             "link": "https://weworkremotely.com/remote-jobs/volga-partners-transcriptionist-reviewer-telugu-freelance?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
             "date": 1795663210
-        },
-        {
-            "title": "Bybit: Country Manager, Germany",
-            "company": "WeWorkRemotely",
-            "company_logo": null,
-            "country": "Worldwide",
-            "employment": "full-time",
-            "skills": [],
-            "salary": null,
-            "link": "https://weworkremotely.com/remote-jobs/bybit-country-manager-germany?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs",
-            "date": 1795631563
-        },
-        {
-            "title": "Celonis: Senior AI Applied Value Architect",
-            "company": "WeWorkRemotely",
-            "company_logo": null,
-            "country": "Worldwide",
-            "employment": "full-time",
-            "skills": [
-                "ai"
-            ],
-            "salary": null,
-            "link": "https://weworkremotely.com/remote-jobs/celonis-senior-ai-applied-value-architect?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-            "date": 1795631520
-        },
-        {
-            "title": "Databricks: Lakebase Associate Director Specialist-Manufacturing",
-            "company": "WeWorkRemotely",
-            "company_logo": null,
-            "country": "Worldwide",
-            "employment": "full-time",
-            "skills": [
-                "data"
-            ],
-            "salary": null,
-            "link": "https://weworkremotely.com/remote-jobs/databricks-lakebase-associate-director-specialist-manufacturing?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
-            "date": 1795631471
-        },
-        {
-            "title": "Databricks: Lakebase Associate Director, Financial Services",
-            "company": "WeWorkRemotely",
-            "company_logo": null,
-            "country": "Worldwide",
-            "employment": "full-time",
-            "skills": [
-                "data"
-            ],
-            "salary": null,
-            "link": "https://weworkremotely.com/remote-jobs/databricks-lakebase-associate-director-financial-services?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
-            "date": 1795631471
-        },
-        {
-            "title": "Hasbro: Sr. Editor (Contract/Temporary) - D&D Universes Beyond",
-            "company": "WeWorkRemotely",
-            "company_logo": null,
-            "country": "Worldwide",
-            "employment": "contract",
-            "skills": [],
-            "salary": null,
-            "link": "https://weworkremotely.com/remote-jobs/hasbro-sr-editor-contract-temporary-d-d-universes-beyond?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-            "date": 1795630810
-        },
-        {
-            "title": "Sumo Logic: Principal Software Engineer",
-            "company": "WeWorkRemotely",
-            "company_logo": null,
-            "country": "Worldwide",
-            "employment": "full-time",
-            "skills": [],
-            "salary": null,
-            "link": "https://weworkremotely.com/remote-jobs/sumo-logic-principal-software-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-            "date": 1795629610
-        },
-        {
-            "title": "American Society of Anesthesiologists\u00ae: Summer Intern - Quality (Health Policy / Economics) - Remote",
-            "company": "WeWorkRemotely",
-            "company_logo": null,
-            "country": "Worldwide",
-            "employment": "internship",
-            "skills": [],
-            "salary": null,
-            "link": "https://weworkremotely.com/remote-jobs/american-society-of-anesthesiologists-summer-intern-quality-health-policy-economics-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-            "date": 1795627210
-        },
-        {
-            "title": "Oddball: QA/Test Engineer",
-            "company": "WeWorkRemotely",
-            "company_logo": null,
-            "country": "Worldwide",
-            "employment": "full-time",
-            "skills": [],
-            "salary": null,
-            "link": "https://weworkremotely.com/remote-jobs/oddball-qa-test-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-            "date": 1795626010
         }
     ]
 }
