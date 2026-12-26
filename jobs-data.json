@@ -1,8 +1,19 @@
 {
     "brand": "IAASSE",
-    "generated_at": "2026-12-26 04:00:15",
+    "generated_at": "2026-12-26 10:15:07",
     "total_jobs": 24,
     "jobs": [
+        {
+            "title": "OKX: Head of Tax Information Reporting",
+            "company": "WeWorkRemotely",
+            "company_logo": null,
+            "country": "Worldwide",
+            "employment": "full-time",
+            "skills": [],
+            "salary": null,
+            "link": "https://weworkremotely.com/remote-jobs/okx-head-of-tax-information-reporting?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs",
+            "date": 1795804319
+        },
         {
             "title": "Maven Clinic: Senior Client Success Manager",
             "company": "WeWorkRemotely",
@@ -267,17 +278,6 @@
             "salary": null,
             "link": "https://weworkremotely.com/remote-jobs/maven-clinic-regional-vice-president-taft-hartley-labor?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
             "date": 1795672940
-        },
-        {
-            "title": "Volga Partners: Transcriptionist Reviewer - Telugu (Freelance)",
-            "company": "WeWorkRemotely",
-            "company_logo": null,
-            "country": "Worldwide",
-            "employment": "contract",
-            "skills": [],
-            "salary": null,
-            "link": "https://weworkremotely.com/remote-jobs/volga-partners-transcriptionist-reviewer-telugu-freelance?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-            "date": 1795663210
         }
     ]
 }
