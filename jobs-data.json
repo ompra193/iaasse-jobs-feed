@@ -1,8 +1,96 @@
 {
     "brand": "IAASSE",
-    "generated_at": "2026-12-28 10:26:41",
+    "generated_at": "2026-12-28 21:11:04",
     "total_jobs": 25,
     "jobs": [
+        {
+            "title": "Galileo: Manager, Licensing and Credentialing",
+            "company": "WeWorkRemotely",
+            "company_logo": null,
+            "country": "Worldwide",
+            "employment": "govt",
+            "skills": [],
+            "salary": null,
+            "link": "https://weworkremotely.com/remote-jobs/galileo-manager-licensing-and-credentialing?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+            "date": 1796018537
+        },
+        {
+            "title": "Maven Clinic: Senior Software Engineer, Backend Engineering",
+            "company": "WeWorkRemotely",
+            "company_logo": null,
+            "country": "Worldwide",
+            "employment": "full-time",
+            "skills": [],
+            "salary": null,
+            "link": "https://weworkremotely.com/remote-jobs/maven-clinic-senior-software-engineer-backend-engineering?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
+            "date": 1796018537
+        },
+        {
+            "title": "Coinbase: Inbound Specialist II, Premium & Wealth",
+            "company": "WeWorkRemotely",
+            "company_logo": null,
+            "country": "Worldwide",
+            "employment": "full-time",
+            "skills": [],
+            "salary": null,
+            "link": "https://weworkremotely.com/remote-jobs/coinbase-inbound-specialist-ii-premium-wealth?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+            "date": 1796018492
+        },
+        {
+            "title": "BeyondTrust: Staff Site Reliability Engineer",
+            "company": "WeWorkRemotely",
+            "company_logo": null,
+            "country": "Worldwide",
+            "employment": "full-time",
+            "skills": [],
+            "salary": null,
+            "link": "https://weworkremotely.com/remote-jobs/beyondtrust-staff-site-reliability-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+            "date": 1796018492
+        },
+        {
+            "title": "Upstart: Senior Backend Software Engineer, Personal Loans",
+            "company": "WeWorkRemotely",
+            "company_logo": null,
+            "country": "Worldwide",
+            "employment": "full-time",
+            "skills": [],
+            "salary": null,
+            "link": "https://weworkremotely.com/remote-jobs/upstart-senior-backend-software-engineer-personal-loans?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
+            "date": 1796018456
+        },
+        {
+            "title": "GitLab: Corporate Development Director",
+            "company": "WeWorkRemotely",
+            "company_logo": null,
+            "country": "Worldwide",
+            "employment": "full-time",
+            "skills": [],
+            "salary": null,
+            "link": "https://weworkremotely.com/remote-jobs/gitlab-corporate-development-director?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+            "date": 1795977174
+        },
+        {
+            "title": "OKX: Senior Compliance Manager, Derivatives Trade Reporting",
+            "company": "WeWorkRemotely",
+            "company_logo": null,
+            "country": "Worldwide",
+            "employment": "full-time",
+            "skills": [],
+            "salary": null,
+            "link": "https://weworkremotely.com/remote-jobs/okx-senior-compliance-manager-derivatives-trade-reporting?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs",
+            "date": 1795977115
+        },
+        {
+            "title": "OKX: Senior Compliance Analyst",
+            "company": "WeWorkRemotely",
+            "company_logo": null,
+            "country": "Worldwide",
+            "employment": "full-time",
+            "skills": [],
+            "salary": null,
+            "link": "https://weworkremotely.com/remote-jobs/okx-senior-compliance-analyst?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs",
+            "date": 1795977107
+        },
         {
             "title": "BeyondTrust: Sr Software Development Engineer",
             "company": "WeWorkRemotely",
@@ -190,98 +278,6 @@
             "salary": null,
             "link": "https://weworkremotely.com/remote-jobs/stripe-events-lead-product-financial-services?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
             "date": 1795890722
-        },
-        {
-            "title": "HR \u00e0 la carte: Senior Word Press / WooCommerce Engineer",
-            "company": "WeWorkRemotely",
-            "company_logo": null,
-            "country": "Worldwide",
-            "employment": "full-time",
-            "skills": [
-                "hr"
-            ],
-            "salary": null,
-            "link": "https://weworkremotely.com/remote-jobs/hr-a-la-carte-senior-word-press-woocommerce-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-            "date": 1795855249
-        },
-        {
-            "title": "Bitwarden: Senior Site Reliability Engineer - FedRAMP",
-            "company": "WeWorkRemotely",
-            "company_logo": null,
-            "country": "Worldwide",
-            "employment": "full-time",
-            "skills": [],
-            "salary": null,
-            "link": "https://weworkremotely.com/remote-jobs/bitwarden-senior-site-reliability-engineer-fedramp?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-            "date": 1795845773
-        },
-        {
-            "title": "Oportun: Staff Technical Program Manager (R14286)",
-            "company": "WeWorkRemotely",
-            "company_logo": null,
-            "country": "Worldwide",
-            "employment": "full-time",
-            "skills": [],
-            "salary": null,
-            "link": "https://weworkremotely.com/remote-jobs/oportun-staff-technical-program-manager-r14286?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-            "date": 1795845760
-        },
-        {
-            "title": "Pinterest: Software Engineer II, EPD Ads",
-            "company": "WeWorkRemotely",
-            "company_logo": null,
-            "country": "Worldwide",
-            "employment": "full-time",
-            "skills": [],
-            "salary": null,
-            "link": "https://weworkremotely.com/remote-jobs/pinterest-software-engineer-ii-epd-ads?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
-            "date": 1795845713
-        },
-        {
-            "title": "Celonis: Senior Value Engineer - Public Sector",
-            "company": "WeWorkRemotely",
-            "company_logo": null,
-            "country": "Worldwide",
-            "employment": "govt",
-            "skills": [],
-            "salary": null,
-            "link": "https://weworkremotely.com/remote-jobs/celonis-senior-value-engineer-public-sector?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-            "date": 1795845675
-        },
-        {
-            "title": "Smartsheet: Software Engineer II, AI Experience (Remote Eligible)",
-            "company": "WeWorkRemotely",
-            "company_logo": null,
-            "country": "Worldwide",
-            "employment": "full-time",
-            "skills": [
-                "ai"
-            ],
-            "salary": null,
-            "link": "https://weworkremotely.com/remote-jobs/smartsheet-software-engineer-ii-ai-experience-remote-eligible?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs",
-            "date": 1795845659
-        },
-        {
-            "title": "OKX: MLRO, Indonesia",
-            "company": "WeWorkRemotely",
-            "company_logo": null,
-            "country": "Worldwide",
-            "employment": "full-time",
-            "skills": [],
-            "salary": null,
-            "link": "https://weworkremotely.com/remote-jobs/okx-mlro-indonesia?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs",
-            "date": 1795845659
-        },
-        {
-            "title": "OKX: Institutional Relationship Management",
-            "company": "WeWorkRemotely",
-            "company_logo": null,
-            "country": "Worldwide",
-            "employment": "full-time",
-            "skills": [],
-            "salary": null,
-            "link": "https://weworkremotely.com/remote-jobs/okx-institutional-relationship-management?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs",
-            "date": 1795845646
         },
         {
             "title": "Storetasker: Senior Shopify Developer (Remote + Flexible)",
